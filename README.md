@@ -51,10 +51,3 @@ The pipeline features dynamic ingestion, schema evolution handling, and custom S
 * **Environment Simulation:** Designed the repository structure with CI/CD in mind, acknowledging how enterprise environments promote code from Dev -> QA -> Prod across different workspaces.
 
 ---
-
-## How to Run This Project
-1. Clone this repository to your local machine or directly into your Databricks Workspace.
-2. Configure your Azure Linked Services (SQL DB to ADLS Gen2) using the provided JSON pipeline definitions.
-3. Attach your Databricks workspace to Unity Catalog.
-4. Execute the Silver layer utility notebooks to start the Autoloader streams.
-5. Run the Gold layer notebooks (`1_FactStream_SCD`, `2_DimUser_SCD`, etc.) sequentially or via a Databricks Workflow Job to process the Star Schema.
